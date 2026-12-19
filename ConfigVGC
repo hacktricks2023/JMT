@@ -1,6 +1,6 @@
 {
   "FileName": "vgc",
-  "Version": "12.7",
+  "Version": "12.8",
   "ReleaseNotes": "",
   "contactSupport": "",
   "config_url": "",
@@ -36,14 +36,14 @@
     {
       "FLAG": "9mobile",
       "proto_spin": "0",
-      "server_type": "ws",
+      "server_type": "http",
       "Name": "sts",
       "NetworkPayload": "yDMz\/7NE7gIgUY+nOyD2Rh5nCit9Go5lvyeTZWMmNTx98IvY5xgusGPkVywC7gTBEE16V+cvH0jywmlShPDDZYP1rDIerzgoQBFsSa060TvCH+tUAZR7gRpdK\/exAnlz4hXJkqJgEIRUpHs6\/frZkv+5p1BrkLjoNuUCl4zbQK\/FDWrQleCojFs4hRRCVsZURyqjB47RcgznKNtqYUdVQYw35geI3rSjGzxFI318TxVaVlnVv2EIzJI18VCBCWL5KSMw0TpXZCZIfiDVmrcAFft1eYxLzrHIp9NbA9RhPi9sXEFW+dTnKMT6224pKxdtcSijlWYgKLbCt\/6o4nJvMEOjg8jd2+54tC3V5Pn4GGnyndboLoJ3I8PcSq3jXyCiDSSrHyJPyQAyHy0gtZAog\/6ISI1Lcq72QcEqVsfAuq+J8Ys+XMHEpfVbY5PtYcOQDTWp4Djq4YvmDGsqJmvvLq+3uG4\/zjYXIYYMDeJyQGiS5VVbmTNhbR4uCeUhwFqAb+lg7uqffmBrjSuKzlRE0tRUJfSqxSy\/flXmBFCYPyxCbF1nDKueHoUm9aLJQlnhNrNLvNxAJoirA9p0MaecsoeHo5k0\/7hR",
       "Info": "",
-      "UseDefProxy": "false",
-      "AutoReplace": "false",
-      "SquidProxy": "WnNJq8p+8KUc\/j+AqDpkRifMf+Ia9k7y302xgbfx4IL5JFbg",
-      "SquidPort": "80",
+      "UseDefProxy": "true",
+      "AutoReplace": "true",
+      "SquidProxy": "bo9L\/N9CiXUGKIqJyuuJh4UwjnWz233t749Cg6tGhCk=",
+      "SquidPort": "",
       "NetworkFrontQuery": "",
       "NetworkBackQuery": ""
     }
@@ -54,11 +54,11 @@
       "proto_spin": "5",
       "server_type": "ws",
       "Name": "tnt",
-      "SSLSNI": "",
-      "SSLPayload": "HU8DpJzKjiDVMPs5IpMLn6Nn\/d1H7KArRc0ARHNri1Jf3QnZmJU7edyls8kGbV4mWITzuOsdFcm9VXxwI5IH+DUfhytb5G6OQwFj0s+oFdsiaed9pvWWHGE\/4xOvmhsaY+WDJZYAupU6ZFu2lxHfxHEqo3ngpcZKF2PXzAQqK6qXl50URke0rYp6cv9a4o8R8pU2IPBNJOLN55UUxlniNaprId6Y6DLNnZU1C7POyIMIAERQ\/rOrI2+RMRFMfR7u29+H1GHOVJ73opFs6SiriK2kAi60LAVQZd2+eV2DqnWpBHGVreoXMG9HHZQFK68lnvP9oXYNzuLyMeHatSHe1HX1kLHUxnxBNYM3IEUVtCNlPdme5Amtuxrnnqp096NOdHRtkCukyZH7PWndMJHQsb\/2QAGaOLh8v1jEaTofRCdrlD6GkmuSns5h2RL3aabkFOMsOl3USVKq\/hlzHTpO\/iS3dDhaUPr\/hqRARrMFj6DAILHepwhY92dgsvM=",
+      "SSLSNI": "WnNJq8p+8KUc\/j+AqDpkRifMf+Ia9k7y302xgbfx4IL5JFbg",
+      "SSLPayload": "urzOT6qD1T4QxZAUkhwmllHr\/ShirTnTtB3s4CpNdEll9\/JVMdAaGGyT+5LS7ZGZ2GJO47GqFB4XZgsoEm7nU2nZMF5Z4agN\/cLsVw4LV7G4GNDgdlpXVKrFyjIpjILk6OZ9ZIWcsbt4qS8AXbcHF9+P0VPQudxCF472iDVVWxswguZ7gZ0a+0HPAFplmH\/mPM6LyQpfO+yaPapxCgjbBWI4QPOsuKhyC4ZAk5Pj6c\/nm0WMYD2ogMCLeQa3IMicB\/etfdFeT2buJNi0bcjok2ii6KpjYX1aFf1t4uWNcGqrdqUnEzrXMEJSZjaBckXfD4\/37Vf+zHArp7rEwL8ahF0bjdL5mwjmDvBZYncwOGPH9vXqgplmTGnHPIk1M7TaVYymdQ5deOdjMww8Zaet1Uhz9jlhSeYUeyMy\/Lnj9u+30hKqy+n9HtzFf8JiQIIm5rCPeclOX6S+7SZ+hVT79aMpXLGmFnYsBJxh3gFbwgZb6jpTBFlRzXYh9LWzYJzmebUnfjvrBTTAUeXH+L7KqNXYcJiy8ylH76jVDmJgaWPoV8Ni+jOVfazvHNek5zydNKYZhrbL7B8iUKQSQEZstZLb4cmg85JM",
       "Info": "",
-      "UseDefProxy": "false",
-      "SquidProxy": "",
+      "UseDefProxy": "true",
+      "SquidProxy": "bo9L\/N9CiXUGKIqJyuuJh4UwjnWz233t749Cg6tGhCk=",
       "SquidPort": "",
       "SSLPort": ""
     }
