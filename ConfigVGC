@@ -1,6 +1,6 @@
 {
   "FileName": "vgc",
-  "Version": "12.6",
+  "Version": "12.7",
   "ReleaseNotes": "",
   "contactSupport": "",
   "config_url": "",
@@ -35,13 +35,13 @@
   "HTTPNetworks": [
     {
       "FLAG": "9mobile",
-      "proto_spin": 0,
+      "proto_spin": "0",
       "server_type": "ws",
       "Name": "sts",
-      "NetworkPayload": "\/FahdNJACNoEhvMyU+6ko9NQbDrm+Bd84qxGL7Ws7MmYskCucCFJu0mNqvooDNiIaSQsFxRl7tkspVTI0a1IweQAYqCGcIF13FR\/tiPG4NQ0vOBwZ9v8Hd8WZ1ZJ4Pqr\/Ia9AJ6OEHI+4S1xyNo5he8+Eni2ohp+WtrK567CECqV18iUgQv\/Hebvp\/Doe7HfaRsJYpiZNjz5R4mAn+cJR9SWLHYQVS6Kg2GzHr4\/KwZTKZ03\/LeJXO7QddqF+aZlAuf\/IbTDIl5mQrphDRYzNIL5Jv48r9NJOxeUjVEqhFV4kpek\/6AgRGNmx3qxrXO\/XPgDQlk5oZHFByraF4l8+7ApIhVnC7MMb3Bo+3OwTfyg6cF9x7j1ehkNHxB+Ph+X2PvXSnJdsen4t\/CDyaDxwXGd\/zCvp+7AOyVzwCrtto7RSr0KLJP9H6XopZZ93MdkLNi+KRN4QCTiw7IEs17TlHM+c4FQqZBJrgGIu3Inbm8OdHK62QZZt\/hltlr3zjB3kaOdKh2tjpRUvWNvG0vFYGKD\/COuNokulLnCmYjVd2p7IQJpnUv2TbzUU3ju55josgIjzQ==",
+      "NetworkPayload": "yDMz\/7NE7gIgUY+nOyD2Rh5nCit9Go5lvyeTZWMmNTx98IvY5xgusGPkVywC7gTBEE16V+cvH0jywmlShPDDZYP1rDIerzgoQBFsSa060TvCH+tUAZR7gRpdK\/exAnlz4hXJkqJgEIRUpHs6\/frZkv+5p1BrkLjoNuUCl4zbQK\/FDWrQleCojFs4hRRCVsZURyqjB47RcgznKNtqYUdVQYw35geI3rSjGzxFI318TxVaVlnVv2EIzJI18VCBCWL5KSMw0TpXZCZIfiDVmrcAFft1eYxLzrHIp9NbA9RhPi9sXEFW+dTnKMT6224pKxdtcSijlWYgKLbCt\/6o4nJvMEOjg8jd2+54tC3V5Pn4GGnyndboLoJ3I8PcSq3jXyCiDSSrHyJPyQAyHy0gtZAog\/6ISI1Lcq72QcEqVsfAuq+J8Ys+XMHEpfVbY5PtYcOQDTWp4Djq4YvmDGsqJmvvLq+3uG4\/zjYXIYYMDeJyQGiS5VVbmTNhbR4uCeUhwFqAb+lg7uqffmBrjSuKzlRE0tRUJfSqxSy\/flXmBFCYPyxCbF1nDKueHoUm9aLJQlnhNrNLvNxAJoirA9p0MaecsoeHo5k0\/7hR",
       "Info": "",
-      "UseDefProxy": false,
-      "AutoReplace": false,
+      "UseDefProxy": "false",
+      "AutoReplace": "false",
       "SquidProxy": "WnNJq8p+8KUc\/j+AqDpkRifMf+Ia9k7y302xgbfx4IL5JFbg",
       "SquidPort": "80",
       "NetworkFrontQuery": "",
