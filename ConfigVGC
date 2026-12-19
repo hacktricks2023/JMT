@@ -1,6 +1,6 @@
 {
   "FileName": "vgc",
-  "Version": "12.8",
+  "Version": "12.9",
   "ReleaseNotes": "",
   "contactSupport": "",
   "config_url": "",
@@ -18,7 +18,7 @@
       "ServerCloudFront": "Aqfcy4pFVhRbEqp5cAiovsW5aBvyXqrg6\/DfVwJStoUO9\/4MiuNMOIXkDgg=",
       "ServerHTTP": "Aqfcy4pFVhRbEqp5cAiovsW5aBvyXqrg6\/DfVwJStoUO9\/4MiuNMOIXkDgg=",
       "TcpPort": "1194:53",
-      "SSLPort": "80",
+      "SSLPort": "443",
       "ProxyHost": "",
       "ProxyPort": "",
       "AutoLogIn": "true",
@@ -28,7 +28,7 @@
       "ovpnCertificate": "",
       "Server_msg": "",
       "Server_exp_box": "false",
-      "Server_exp": "0-spliter-11:07 am",
+      "Server_exp": "0-spliter-12:24 pm",
       "server_web_renew": "www.vpnjantit.com"
     }
   ],
