@@ -1,6 +1,6 @@
 {
   "FileName": "vgc",
-  "Version": "12.4",
+  "Version": "12.6",
   "ReleaseNotes": "",
   "contactSupport": "",
   "config_url": "",
@@ -11,24 +11,24 @@
   "Servers": [
     {
       "Name": "ph",
-      "serverType": 1,
+      "serverType": "1",
       "FLAG": "afghanistan",
-      "Category": 0,
+      "Category": "0",
       "ServerIP": "Aqfcy4pFVhRbEqp5cAiovsW5aBvyXqrg6\/DfVwJStoUO9\/4MiuNMOIXkDgg=",
       "ServerCloudFront": "Aqfcy4pFVhRbEqp5cAiovsW5aBvyXqrg6\/DfVwJStoUO9\/4MiuNMOIXkDgg=",
       "ServerHTTP": "Aqfcy4pFVhRbEqp5cAiovsW5aBvyXqrg6\/DfVwJStoUO9\/4MiuNMOIXkDgg=",
       "TcpPort": "1194:53",
-      "SSLPort": "443",
+      "SSLPort": "80",
       "ProxyHost": "",
       "ProxyPort": "",
-      "AutoLogIn": true,
+      "AutoLogIn": "true",
       "Username": "so0RlLsSa8yYF5Am+UMiyGCdeq3aSPA1pUEJ+JWGgE5CnYBY1ezdsV59Kp8ztQmwQfi9InJ8gvY=",
       "Password": "x+X\/tSf5C6DwwhNuYVDFHQ==",
-      "MultiCert": false,
+      "MultiCert": "false",
       "ovpnCertificate": "",
       "Server_msg": "",
-      "Server_exp_box": false,
-      "Server_exp": "0-spliter-9:59 am",
+      "Server_exp_box": "false",
+      "Server_exp": "0-spliter-11:07 am",
       "server_web_renew": "www.vpnjantit.com"
     }
   ],
@@ -51,16 +51,16 @@
   "SSLNetworks": [
     {
       "FLAG": "9mobile",
-      "proto_spin": 5,
+      "proto_spin": "5",
       "server_type": "ws",
       "Name": "tnt",
       "SSLSNI": "",
-      "SSLPayload": "\/FahdNJACNoEhvMyU+6ko9NQbDrm+Bd84qxGL7Ws7MmYskCucCFJu0mNqvooDNiIaSQsFxRl7tkspVTI0a1IweQAYqCGcIF13FR\/tiPG4NQ0vOBwZ9v8Hd8WZ1ZJ4Pqr\/Ia9AJ6OEHI+4S1xyNo5he8+Eni2ohp+WtrK567CECqV18iUgQv\/Hebvp\/Doe7HfaRsJYpiZNjz5R4mAn+cJR9SWLHYQVS6Kg2GzHr4\/KwZTKZ03\/LeJXO7QddqF+aZlAuf\/IbTDIl5mQrphDRYzNIL5Jv48r9NJOxeUjVEqhFV4kpek\/6AgRGNmx3qxrXO\/XPgDQlk5oZHFByraF4l8+7ApIhVnC7MMb3Bo+3OwTfyg6cF9x7j1ehkNHxB+Ph+X2PvXSnJdsen4t\/CDyaDxwXGd\/zCvp+7AOyVzwCrtto7RSr0KLJP9H6XopZZ93MdkLNi+KRN4QCTiw7IEs17TlHM+c4FQqZBJrgGIu3Inbm8OdHK62QZZt\/hltlr3zjB3kaOdKh2tjpRUvWNvG0vFYGKD\/COuNokulLnCmYjVd2p7IQJpnUv2TbzUU3ju55josgIjzQ==",
+      "SSLPayload": "HU8DpJzKjiDVMPs5IpMLn6Nn\/d1H7KArRc0ARHNri1Jf3QnZmJU7edyls8kGbV4mWITzuOsdFcm9VXxwI5IH+DUfhytb5G6OQwFj0s+oFdsiaed9pvWWHGE\/4xOvmhsaY+WDJZYAupU6ZFu2lxHfxHEqo3ngpcZKF2PXzAQqK6qXl50URke0rYp6cv9a4o8R8pU2IPBNJOLN55UUxlniNaprId6Y6DLNnZU1C7POyIMIAERQ\/rOrI2+RMRFMfR7u29+H1GHOVJ73opFs6SiriK2kAi60LAVQZd2+eV2DqnWpBHGVreoXMG9HHZQFK68lnvP9oXYNzuLyMeHatSHe1HX1kLHUxnxBNYM3IEUVtCNlPdme5Amtuxrnnqp096NOdHRtkCukyZH7PWndMJHQsb\/2QAGaOLh8v1jEaTofRCdrlD6GkmuSns5h2RL3aabkFOMsOl3USVKq\/hlzHTpO\/iS3dDhaUPr\/hqRARrMFj6DAILHepwhY92dgsvM=",
       "Info": "",
-      "UseDefProxy": false,
-      "SquidProxy": "WnNJq8p+8KUc\/j+AqDpkRifMf+Ia9k7y302xgbfx4IL5JFbg",
-      "SquidPort": "80",
-      "SSLPort": "80"
+      "UseDefProxy": "false",
+      "SquidProxy": "",
+      "SquidPort": "",
+      "SSLPort": ""
     }
   ],
   "JSONsettings": [
